@@ -1,0 +1,210 @@
+.page {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(360deg, #020306 0%, #101B2A 40%, #263D59 70%, #8799AA 100%);
+}
+
+nav div {
+    color: #101B2A;
+    padding: 10px 30px;
+}
+
+nav img {
+    height: 50px;
+    display: block;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0 30px;
+}
+
+nav a {
+    color: white;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #101B2A;
+}
+
+main {
+    background: linear-gradient(180deg, #020306 0%, #101B2A 40%, #263D59 70%, #263D75 100%);
+    padding: 40px 30px;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Archivo Black", sans-serif;
+    font-style: italic;
+    color: whitesmoke;
+    font-size: 56px;
+    margin: 0 0 20px;
+}
+
+.subtitle {
+    font-weight: 400;
+    color: whitesmoke;
+    letter-spacing: 0.05em;
+    margin: 0 0 40px;
+}
+
+body {
+    margin: 0;
+    background-color: #101B2A;
+    font-family: Verdana, Geneva, sans-serif;
+    color: whitesmoke;
+    font-style: inherit;
+}
+
+main img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+main p {
+    margin: 30px 0 0;
+    font-family: "Archivo Medium", sans-serif;
+    font-size: 20px;
+    line-height: 2.0;
+}
+
+nav a:hover {
+    opacity: 1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(360deg, #020306 0%, #101B2A 40%, #263D59 70%, #8799AA 100%);
+}
+
+
+.banner {
+    height: 300px;
+}
+
+.intro {
+    max-width: 800px;
+    margin: 30px auto 0;
+}
+
+
+
+
+
+/* ===== CARDS ===== */
+
+
+
+
+.cards {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.card {
+    flex: 1;
+    background-color: #16233a;
+    padding: 25px;
+}
+
+.card h2 {
+    margin: 0 0 30px;
+    font-family: "Archivo Medium", sans-serif;
+    font-size: 24px;
+    color: whitesmoke;
+}
+
+.card img {
+    height: 380px;
+}
+
+.card p {
+    margin: 10px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: whitesmoke;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #0066b1;
+    color: white;
+    border: 3px solid #0066b1;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: white;
+    color: #0066b1;
+}
+
+
+
+
+
+/* ===== CONTACT ===== */
+
+
+
+
+
+.contact {
+    text-align: left;
+    min-height: 70vh;
+}
+
+.contact-content {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+address {
+    flex: 1;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+address a {
+    color: #8ec5ff;
+}
+
+.map-box {
+    flex: 2;
+}
+
+.map {
+    height: 800px;
+}
