@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quest 4</title>
+</head>
+<body>
+<h1>Sorting Hat</h1>
+<p id="target"></p>
+<script>
+  function getRandom() {
+    return Math.floor(Math.random() * 4) + 1;
+  }
+    const name = prompt('What is your name?');
+    const number = getRandom();
+
+    let house;
+    if (number === 1) {
+        house = 'Gryffindor';
+    } else if (number === 2) {
+        house = 'Slytherin';
+    } else if (number === 3) {
+        house = 'Hufflepuff';
+    } else {
+        house = 'Ravenclaw';
+    }
+
+    document.querySelector('#target').innerHTML = `${name}, you are ${house}.`;
+</script>
+</body>
+</html>

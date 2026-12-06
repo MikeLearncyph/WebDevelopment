@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quest 5</title>
+</head>
+<body>
+<h1>Leap Year</h1>
+<p id="target"></p>
+<script>
+  const year = parseInt(prompt('Enter the year to calculate:'));
+  let Leapyear;
+
+  if (year % 400 === 0) {
+    Leapyear = true;
+  } else if (year % 100 === 0) {
+    Leapyear = false;
+  } else if (year % 4 === 0) {
+    Leapyear = true;
+  } else {
+    Leapyear = false;
+  }
+
+  if (Leapyear) {
+    document.querySelector('#target').innerHTML = `${year} is a leap year`;
+  } else {
+    document.querySelector('#target').innerHTML = `${year} is not a leap year`;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quest 3</title>
+</head>
+<body>
+<h1>Sum, product and average</h1>
+<p id="target"></p>
+<script>
+  const a = parseInt(prompt('Enter the first integer:'));
+  const b = parseInt(prompt('Enter the second integer:'));
+  const c = parseInt(prompt('Enter the third integer:'));
+
+  const sum = a + b + c;
+  const product = a * b * c;
+  const average = sum / 3;
+
+  document.querySelector('#target').innerHTML =
+          `Sum: ${sum}<br>Product: ${product}<br>Average: ${average}`;
+</script>
+</body>
+</html>
