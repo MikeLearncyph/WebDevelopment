@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quest 4</title>
+</head>
+<body>
+    <h1>Until Zeros</h1>
+ <script>
+    const numbers = [];
+
+    while (true) {
+        const num = parseInt(prompt('Enter a number (enter 0 to stop):'));
+        if (num === 0) {
+            break;
+        }
+        numbers.push(num);
+    }
+    
+numbers.sort((a, b) => b - a);
+
+    for (let i = 0; i < numbers.length; i++) {
+        console.log(numbers[i]);
+    }
+ </script>   
+</body>
+<html>   

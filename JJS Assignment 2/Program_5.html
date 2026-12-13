@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quest 5</title>
+</head>
+<body>
+    <h1>Meet Again</h1>
+<script>
+    const numbers = [];
+    
+     while (true) {
+        const num = parseInt(prompt('Enter a number (enter the same number to stop):'));
+        if (numbers.includes(num)) {
+        console.log('The number has already been given');
+        break;
+        }
+        numbers.push(num);
+    }
+numbers.sort((a, b) => a - b);
+console.log(numbers)
+</script>
+</body>
+<html>    

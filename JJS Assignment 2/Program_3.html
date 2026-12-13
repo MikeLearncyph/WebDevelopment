@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quest 3</title>
+</head>
+<body>
+    <h1>Six Dogs</h1>
+    <ul id="target"></ul>
+<script>
+    const names = [];
+
+for (let i = 0; i < 6; i++) {
+  const name = prompt(`Enter the name of dog ${i + 1}:`);
+  names.push(name);
+}
+
+names.sort();
+
+let html = '';
+
+    for (let i = 0; i < names.length; i++) {
+        html += `<li>${names[i]}</li>`;
+    }
+    document.querySelector('#target').innerHTML = html;
+</script>    
+</body>
+<html>
